@@ -1,0 +1,19 @@
+{
+  "name": "象棋大战",
+  "short_name": "象棋大战",
+  "description": "排位赛和娱乐模式的人机象棋对战。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ed",
+  "theme_color": "#282018",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
