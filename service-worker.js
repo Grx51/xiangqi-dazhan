@@ -1,4 +1,4 @@
-const CACHE_NAME = "xiangqi-dazhan-v1";
+const CACHE_NAME = "xiangqi-dazhan-v2";
 const APP_FILES = [
   "./",
   "./index.html",
